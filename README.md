@@ -24,6 +24,11 @@
 
 ## Featured Projects
 
+### [Chase Tracker](https://github.com/SMFawaz24/chase-tracker) — IPL Win Probability, Ball by Ball
+XGBoost model trained on **122,857 chase deliveries** across all IPL seasons and tested on **16,166 unseen deliveries** from 2025 and 2026: Brier score **0.174** vs 0.248 for a constant guess, log-loss 0.576 vs 0.689. Replay any chase, jump to its turning points, or try your own scenario in the browser, with a FastAPI integration.
+`Python` · `XGBoost` · `FastAPI` · `JavaScript`
+[Live: chase.f4w4z.dev](https://chase.f4w4z.dev)
+
 ### [SRM Auto Login](https://github.com/SMFawaz24/srm-auto-login)
 Published Chrome extension (Manifest V3) that fills and submits the SRM campus network portal login when the session expires. Credentials stay on-device via the Chrome Storage API, and it serves **~2,000 active users**.
 `JavaScript` · `Manifest V3` · `Chrome Storage API` · `Webpack`
@@ -47,7 +52,7 @@ End-to-end analytics project over **1,095 matches and 260,920 deliveries**: a fi
 Object-detection pipeline using **YOLOv8** to find human survivors in debris from drone footage, with the inference path optimized for low-latency edge processing.
 `Python` · `TensorFlow` · `YOLOv8` · `Computer Vision`
 
-### Cloud Infrastructure Stability Analysis
+### [Cloud Infrastructure Stability Analysis](https://github.com/SMFawaz24/cloud-infrastructure-stability)
 Anomaly detection on simulated cloud-performance metrics (Z-score and Isolation Forest), with experiments tracked in MLflow and a Flask dashboard deployed on AWS EC2.
 `Python` · `Scikit-learn` · `MLflow` · `Flask` · `AWS EC2`
 
@@ -66,9 +71,9 @@ My ongoing machine learning notes and notebooks, covering NumPy, covariance/corr
 | Area | Tools |
 |---|---|
 | **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![C](https://img.shields.io/badge/-C-A8B9CC?logo=c&logoColor=black) ![C++](https://img.shields.io/badge/-C++-00599C?logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=postgresql&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?logo=gnubash&logoColor=white) |
-| **AI / ML** | TensorFlow, YOLOv8, Computer Vision, Deep Learning, Scikit-learn, MLflow, RAG, Vector Databases |
-| **Data** | Pandas, NumPy, Matplotlib, Apache Spark, Java Streams API, Power BI, Excel, Jupyter, KNIME |
-| **Web** | React, Next.js, Node.js, Express, Redux, REST APIs, Webpack, Chrome Extensions (MV3), Flask |
+| **AI / ML** | XGBoost, TensorFlow, YOLOv8, Computer Vision, Deep Learning, Scikit-learn, MLflow, RAG, Vector Databases |
+| **Data** | Pandas, NumPy, Matplotlib, Apache Spark, Java Streams API, Power BI, Jupyter, KNIME |
+| **Web** | React, Next.js, Node.js, Express, Redux, REST APIs, Webpack, Chrome Extensions (MV3), Flask, FastAPI |
 | **Cloud & DevOps** | AWS (EC2, S3, RDS), Kubernetes, Grafana, Prometheus, Terraform, Docker, Git, GitHub, Linux |
 | **Databases** | PostgreSQL, MySQL, MongoDB |
 | **Testing & Tools** | Postman, Selenium, TestNG, IntelliJ |
@@ -84,8 +89,6 @@ My ongoing machine learning notes and notebooks, covering NumPy, covariance/corr
 - Data Analytics Using Python (NPTEL, 2026)
 - Introduction to Machine Learning (NPTEL, 2025)
 - Networking Basics (Cisco, 2025)
-- Google AI Essentials (2024)
-- Preparing Data for Analysis with Microsoft Excel (2025)
 
 ---
 
