@@ -18,7 +18,7 @@
 - Interested in **software engineering, backend/full-stack, data engineering and applied ML**
 - Shipped a **Chrome Web Store extension** used by ~2,000 students on campus
 - Languages: English, Hindi, Urdu (fluent) · German (basic)
-- **Open to software engineering and data roles**
+- **Open to software engineering, cloud and data roles**
 
 ---
 
@@ -105,6 +105,6 @@ My ongoing machine learning notes and notebooks, covering NumPy, covariance/corr
 
 - Building toward a final-year major project in ML/DL
 - Going deeper on cloud (AWS) and data engineering
-- Looking for software engineering and data roles
+- Looking for software engineering, cloud and data roles
 
 <p align="center"><i>Always learning, always building.</i></p>
