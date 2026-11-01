@@ -15,7 +15,7 @@
 ## About
 
 - B.Tech in Computer Science & Engineering (AI/ML specialization) at **SRM Institute of Science and Technology**, graduating **2027** (CGPA **8.69 / 10**)
-- Interested in **software engineering, backend/full-stack, data engineering and applied ML**
+- Interested in **software engineering, cloud/DevOps, data engineering and applied ML**
 - Shipped a **Chrome Web Store extension** used by ~2,000 students on campus
 - Languages: English, Hindi, Urdu (fluent) · German (basic)
 - **Open to software engineering, cloud and data roles**
