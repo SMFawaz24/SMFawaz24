@@ -29,6 +29,11 @@ XGBoost model trained on **122,857 chase deliveries** across all IPL seasons and
 `Python` · `XGBoost` · `FastAPI` · `JavaScript`
 [Live: chase.f4w4z.dev](https://chase.f4w4z.dev)
 
+### [Cricket Arcade](https://github.com/SMFawaz24/chase-tracker) — LLM-Written, SQL-Verified Trivia
+Four IPL trivia games built from the same ball-by-ball data: quick quiz, higher or lower, guess the player and a chase predictor. An LLM proposes the questions, SQL (DuckDB) verifies every fact, and validators reject anything ungrounded or that leaks the answer, so a wrong answer never reaches a player. The question bank is built offline, so there is no runtime LLM cost.
+`Python` · `DuckDB` · `LLM pipeline` · `sqlglot` · `JavaScript`
+[Play: chase.f4w4z.dev/arcade](https://chase.f4w4z.dev/arcade/)
+
 ### [SRM Auto Login](https://github.com/SMFawaz24/srm-auto-login)
 Published Chrome extension (Manifest V3) that fills and submits the SRM campus network portal login when the session expires. Credentials stay on-device via the Chrome Storage API, and it serves **~2,000 active users**.
 `JavaScript` · `Manifest V3` · `Chrome Storage API` · `Webpack`
@@ -47,6 +52,10 @@ Interactive dashboard over **65,974 ATP matches (2000–2025)**: head-to-head re
 ### [IPL Dashboard (2008–2024)](https://github.com/SMFawaz24/IPL-dashboard)
 End-to-end analytics project over **1,095 matches and 260,920 deliveries**: a five-notebook Python cleaning/EDA pipeline feeding a 5-page interactive Power BI dashboard.
 `Python` · `Pandas` · `Seaborn` · `Power BI`
+
+### Cost-per-Request Kubernetes Autoscaler *(team college project)*
+A custom autoscaler that scales a Kubernetes cluster on AWS EC2 by cost per request, provisioned with Terraform. Built with Vedant Vadke and Shreyans Modi.
+`Kubernetes` · `Terraform` · `AWS EC2`
 
 ### Project Eagle-Eye — AI-Powered Disaster Rescue
 Object-detection pipeline using **YOLOv8** to find human survivors in debris from drone footage, with the inference path optimized for low-latency edge processing.
