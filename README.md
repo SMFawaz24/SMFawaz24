@@ -27,12 +27,12 @@
 ### [Chase Tracker](https://github.com/SMFawaz24/chase-tracker) — IPL Win Probability, Ball by Ball
 XGBoost model trained on **122,857 chase deliveries** across all IPL seasons and tested on **16,166 unseen deliveries** from 2025 and 2026: Brier score **0.174** vs 0.248 for a constant guess, log-loss 0.576 vs 0.689. Replay any chase, jump to its turning points, or try your own scenario in the browser, with a FastAPI integration.
 `Python` · `XGBoost` · `FastAPI` · `JavaScript`
-[Live: chase.f4w4z.dev](https://chase.f4w4z.dev)
+[Live: chase.f4w4z.dev](https://chase-tracker-static.vercel.app)
 
 ### [Cricket Arcade](https://github.com/SMFawaz24/chase-tracker) — LLM-Written, SQL-Verified Trivia
 Four IPL trivia games built from the same ball-by-ball data: quick quiz, higher or lower, guess the player and a chase predictor. An LLM proposes the questions, SQL (DuckDB) verifies every fact, and validators reject anything ungrounded or that leaks the answer, so a wrong answer never reaches a player. The question bank is built offline, so there is no runtime LLM cost.
 `Python` · `DuckDB` · `LLM pipeline` · `sqlglot` · `JavaScript`
-[Play: chase.f4w4z.dev/arcade](https://chase.f4w4z.dev/arcade/)
+[Play: chase.f4w4z.dev/arcade](https://chase-tracker-static.vercel.app/arcade/)
 
 ### [SRM Auto Login](https://github.com/SMFawaz24/srm-auto-login)
 Published Chrome extension (Manifest V3) that fills and submits the SRM campus network portal login when the session expires. Credentials stay on-device via the Chrome Storage API, and it serves **~2,000 active users**.
@@ -42,12 +42,12 @@ Published Chrome extension (Manifest V3) that fills and submits the SRM campus n
 ### [Veriflow](https://github.com/SMFawaz24/veriflow) — CSV Validation, Cleaning & Transformation
 Revamped 2.1 version of my Data Scaler project: a CSV pipeline that profiles columns, validates, cleans and transforms data, with a REST API and expiring download links.
 `Node.js` · `Express` · `REST APIs` · `HTML/JS`
-[Live: veriflow.f4w4z.dev](https://veriflow.f4w4z.dev)
+[Live: veriflow.f4w4z.dev](https://veriflow-rb4h.onrender.com)
 
 ### [ATP Analytics](https://github.com/SMFawaz24/atp-analytics) — Player Comparison Dashboard
 Interactive dashboard over **65,974 ATP matches (2000–2025)**: head-to-head records, titles by tournament level, surface performance and conditional win rates. Single-file, zero dependencies.
 `JavaScript` · `HTML/CSS` · `Data Visualization`
-[Live: tennis.f4w4z.dev](https://tennis.f4w4z.dev/)
+[Live: tennis.f4w4z.dev](https://smfawaz24.github.io/atp-analytics/)
 
 ### [IPL Dashboard (2008–2024)](https://github.com/SMFawaz24/IPL-dashboard)
 End-to-end analytics project over **1,095 matches and 260,920 deliveries**: a five-notebook Python cleaning/EDA pipeline feeding a 5-page interactive Power BI dashboard.
