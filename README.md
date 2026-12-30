@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://portfolio.f4w4z.dev"><img src="https://img.shields.io/badge/Portfolio-portfolio.f4w4z.dev-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolioupdate-smfawaz24s-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-portfolio.f4w4z.dev-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/syed-mohammad-fawaz"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:syedmdfawaz@gmail.com"><img src="https://img.shields.io/badge/Email-syedmdfawaz@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
